@@ -34,7 +34,7 @@ header nav a[aria-current]{color:#fff;border-color:var(--mark)}
 .band{background:var(--band);color:var(--on);padding-block:clamp(28px,4vw,56px)}
 .band>p{color:var(--on2);font-size:17px;margin-top:12px}
 .toc{scrollbar-width:none;display:flex;gap:4px 20px;overflow-x:auto;border-bottom:1px solid var(--line);align-items:center;background:var(--bg)}
-.toc a{flex:none;padding:13px 0;text-decoration:none;font-size:15px;font-weight:500}.toc button{flex:none;margin-left:auto;min-height:44px;border:1px solid var(--teal);background:none;color:var(--teal);border-radius:6px;padding:0 14px;font-size:14px;font-weight:700}
+.toc a{flex:none;padding:13px 0;text-decoration:none;font-size:15px;font-weight:500}
 section{padding-block:clamp(30px,4vw,52px);border-bottom:1px solid var(--line)}
 section.rf{background:var(--redbg)}section.rf h2{color:var(--red)}section.tint{background:var(--pale)}
 .advt{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;min-height:44px}.advt:focus-visible{outline:3px solid var(--teal);outline-offset:4px;border-radius:4px}
@@ -88,7 +88,7 @@ footer{padding:28px max(5vw,16px,calc((100vw - 1200px)/2));font-size:14px;color:
 .ab{all:unset;cursor:pointer;border-bottom:1px dotted currentColor}.ab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 #abp{position:absolute;z-index:10;max-width:min(320px,calc(100vw - 24px));background:#10252b;color:#fff;border:1px solid #6fd0dd;border-radius:8px;padding:10px 14px;font-size:15px;line-height:1.5}#abp[hidden]{display:none}#abp b{display:block}
 body>footer,main~footer{padding-bottom:90px}
-@media(max-width:700px){.now{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#trace,.toc a{display:none}.toc{border:0;padding-top:12px}header nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}header nav a{text-align:center}}
+@media(max-width:700px){.now{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#trace,.toc{display:none}header nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}header nav a{text-align:center}}
 @media print{#tocb,#tocp,#abp,.back{display:none!important}}
 .step{display:flex;gap:10px;align-items:center;margin-top:32px}.step i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--teal);color:var(--bg);font:800 16px/30px Figtree,sans-serif;text-align:center}.none{border-top:1px solid var(--line);padding-top:10px}.out.stop{border-color:var(--red);background:var(--redbg)}#sdose[hidden],#scum[hidden]{display:none}summary{cursor:pointer;min-height:44px;padding:10px 0;color:var(--teal);font-weight:700}#ket-steps{border-bottom:1px solid var(--line);margin-top:12px}</style></head><body>
 <header><nav aria-label="主軸"><a href="#home">總覽</a><a href="#febrile-seizure">熱痙攣</a><a href="#epilepsy">癲癇</a><a href="#development">發展遲緩</a><a href="#neuro-exam">神經學檢查</a><a href="#drugs">院內藥物</a></nav><input id="q" type="search" placeholder="搜尋，例如：腰椎穿刺" aria-label="搜尋全站" autocomplete="off"></header><div id="hits" hidden></div>
@@ -101,7 +101,7 @@ body>footer,main~footer{padding-bottom:90px}
 <a href="#development"><h2>發展遲緩</h2><p>先知道正常，才能辨認異常。拖動年齡，看該會什麼、什麼沒做到要警覺。</p></a>
 <a href="#neuro-exam"><h2>神經學檢查</h2><p>用生理學貫穿理解。點選運動路徑的任一站，看徵象為何出現、該開什麼檢查。</p></a></div></section>
 
-<section><h2>怎麼讀這個網站</h2><div class="two"><ul><li><b>決策流程：</b>一次回答一題，走到終點會列出方向、處置與檢查；可點已選的答案回去改，也可切換成完整流程圖。每個終點下方標示文獻核對狀態，並寫出哪些項目還沒有原文支持。流程為教學整理，不取代主治醫師判斷。</li><li><b>核心與進階：</b>標示「進階」的段落，以及生酮飲食、參考文獻等較少用的內容，預設收合，點標題展開；每章上方的按鈕可一次展開或收合。Red flags 與處置一律展開。</li><li><b>找段落與縮寫：</b>右下角「目錄」隨時可跳到本章任一段；有虛線底線的縮寫，點一下看全名。</li><li><b class="warn">紅色</b>：不可忽略的危險徵象。</li><li><mark>黃色</mark>：科主任手寫筆記，以及院內工作手冊的規定與核對提醒；與現行文獻不同之處另行並列，不更動原意。</li></ul><ul><li><b>參考文獻</b>標示「已核對」者，本站該處數字已對照原文或官方頁面；標示「待核對」者為通用教科書知識或僅讀到摘要，正式引用前請查原文。</li><li><b>劑量</b>為學習用途。實際開立以院內處方集、藥品仿單與主治醫師指示為準。</li></ul></div></section></article>
+<section><h2>怎麼讀這個網站</h2><div class="two"><ul><li><b>決策流程：</b>一次回答一題，走到終點會列出方向、處置與檢查；可點已選的答案回去改，也可切換成完整流程圖。每個終點下方標示文獻核對狀態，並寫出哪些項目還沒有原文支持。流程為教學整理，不取代主治醫師判斷。</li><li><b>核心與進階：</b>標示「進階」的段落，以及生酮飲食、參考文獻等較少用的內容，預設收合，點標題展開。Red flags 與處置一律展開。</li><li><b>找段落與縮寫：</b>右下角「目錄」隨時可跳到本章任一段；有虛線底線的縮寫，點一下看全名。</li><li><b class="warn">紅色</b>：不可忽略的危險徵象。</li><li><mark>黃色</mark>：科主任手寫筆記，以及院內工作手冊的規定與核對提醒；與現行文獻不同之處另行並列，不更動原意。</li></ul><ul><li><b>參考文獻</b>標示「已核對」者，本站該處數字已對照原文或官方頁面；標示「待核對」者為通用教科書知識或僅讀到摘要，正式引用前請查原文。</li><li><b>劑量</b>為學習用途。實際開立以院內處方集、藥品仿單與主治醫師指示為準。</li></ul></div></section></article>
 <article id="febrile-seizure" hidden><div class="band" id="fs-acute"><h1>滿 5 分鐘就當重積處理</h1><p>多數熱痙攣在幾分鐘內自行停止；超過 5 分鐘就不太會自己停，越晚給藥越難止。輸入體重即可換算各階段劑量。</p>
 <div class="field"><label for="wt">體重 <input id="wt" type="number" min="3" max="100" step="0.5" placeholder="必填" inputmode="decimal"> kg</label><span id="wtmsg"></span></div><div class="phase" id="phase"></div>
 <p class="tip">時間與劑量依 AES 2016 流程圖。第一線選一種、給足單次劑量，不要拆成多次小劑量。lorazepam 與 diazepam 靜注可重複一次；重複給 benzodiazepine 時要準備呼吸道。計算結果須由開立者覆核。</p></div>
@@ -266,8 +266,7 @@ A('.stack').forEach(t=>{const h=A('thead th',t).map(x=>x.textContent);A('tbody t
 A('.adv,.fold').forEach(s=>{const h=s.querySelector('h2'),b=document.createElement('button'),d=document.createElement('div');
   b.type='button';b.className='advt';b.append(...h.childNodes);h.append(b);d.className='advb';d.id=s.id+'-body';b.setAttribute('aria-controls',d.id);
   while(h.nextSibling)d.append(h.nextSibling);s.append(d);b.onclick=()=>setAdv(s,d.hidden)});
-function setAdv(s,open){s.querySelector('.advb').hidden=!open;s.querySelector('.advt').setAttribute('aria-expanded',open);
-  const a=s.closest('article'),m=a.querySelector('.mode');if(m)m.textContent=(A('.advb',a).some(d=>d.hidden)?'展開':'收合')+'全部'}
+function setAdv(s,open){s.querySelector('.advb').hidden=!open;s.querySelector('.advt').setAttribute('aria-expanded',open);}
 // 決策流程：q 題目（t 題幹, h 判斷標準, o 選項[文字,去處,危險], m 複選）；e 終點[方向, 急迫度, 立刻做, 檢查, 提醒, 下一步]
 const U=['依門診或常規安排','今天就和主治醫師討論','立刻通知主治醫師'];
 const FL={
@@ -381,8 +380,7 @@ function fgo(f,k,user){const box=f.d.querySelector('.fone'),q=f.q[k],e=f.e[k],ul
   if(user){abbr(box);box.querySelector('h3').focus({preventScroll:true});const y=f.d.getBoundingClientRect().top;if(y<76||box.querySelector('h3').getBoundingClientRect().top>innerHeight*.6)f.d.scrollIntoView()}}
 // 章內目錄
 A('article .toc').forEach(n=>{const a=n.closest('article');
-  n.innerHTML=A('section[id]',a).map(s=>`<a href="#${s.id}"${s.classList.contains('adv')?' class="a"':''}>${s.querySelector('h2').textContent.split(/[：:，]/)[0]}</a>`).join('')+'<button type="button" class="mode"></button>'});
-A('.mode').forEach(b=>{const L=A('.adv,.fold',b.closest('article'));b.hidden=!L.length;b.onclick=()=>{const o=L.some(s=>s.querySelector('.advb').hidden);L.forEach(s=>setAdv(s,o))}});
+  n.innerHTML=A('section[id]',a).map(s=>`<a href="#${s.id}"${s.classList.contains('adv')?' class="a"':''}>${s.querySelector('h2').textContent.split(/[：:，]/)[0]}</a>`).join('')});
 A('.adv,.fold').forEach(s=>setAdv(s,false));
 document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]'),s=l&&$(l.hash.slice(1))?.closest('.adv,.fold');if(s)setAdv(s,true)});
 // 縮寫：每段第一次出現時可點開看全名
